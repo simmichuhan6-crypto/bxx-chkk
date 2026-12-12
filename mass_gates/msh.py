@@ -1,4 +1,5 @@
-           # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+import threading
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 # AIogram Imports
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 from aiogram import types, F, Router, Bot
@@ -151,7 +152,7 @@ def _start_msh_gc():
                 _cleanup_msh_sessions()
             except Exception:
                 pass
-    _threading.Thread(target=_loop, daemon=True, name='msh_gc').start()
+    threading.Thread(target=loop, daemon=True, name='msh_gc').start()
 
 _start_msh_gc()
 
