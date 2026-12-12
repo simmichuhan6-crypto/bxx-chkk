@@ -158,7 +158,7 @@ _start_msh_gc()
 
 router = Router()
 
-API_BASE_URL = ""
+API_BASE_URL = "https://infinite-bayou-17327-c41f83836110.herokuapp.com/shopii"
 
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 # CALLBACK DATA
